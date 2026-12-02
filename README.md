@@ -46,7 +46,7 @@ pip install jupyterlab numpy scipy matplotlib contourpy
 
 Run each notebook's cells in order. The first-order notebook is the quickest; the section integrations and action tables elsewhere take longest. Plots are saved in the notebooks.
 
-Some saved outputs are stale: the import cells of the first-order and expanded-sections notebooks, and Checks 3 and 4 of the first-order notebook, hold errors from a session without NumPy installed or with earlier cells not run. The export cells at the end of expanded-sections were not run.
+The saved output of the import cell in the expanded-sections notebook is stale: it holds an error from a session without NumPy installed.
 
 ## Credits
 
